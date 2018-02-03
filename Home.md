@@ -1,4 +1,4 @@
-<pre>
+'''
 <html>
 <style>
     #all {
@@ -404,4 +404,4 @@
 </body>
 
 </html>
-</pre>
+'''

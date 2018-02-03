@@ -9,3 +9,5 @@ Short vision:
 
 Long vision:
 1. On a webpage user can select any text and add comment. Script must be able to find the dom element the text was part of and create entry (<dom-id>, <start-position>, <end-position>) -> <comment> and store in a local db.
+2. We would want to do the short vision on any webpage using greasemonkey script. We can keep data in s3 or dynamodb based weburl in question. On activation of greasemonkey script prompt the user for name first.
+3. Use optimistic locking for conflict resolution. On conflict ask the user to open the page again in new tab and copy their comments. 
